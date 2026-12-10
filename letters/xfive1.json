@@ -1,0 +1,25 @@
+{
+  "company": "X5 Group",
+  "ru": {
+    "title": "Сопроводительное письмо в X5 Group",
+    "paragraphs": [
+      "Здравствуйте!",
+      "Пишу по вакансии Data Scientist в команду ad-hoc аналитики X5 Group. Мой основной профиль охватывает Fullstack Python-разработку, проектирование систем и AI-интеграцию. Прямого опыта разработки нейросетей у меня нет. В основном проекте, который я веду последние 9 месяцев, работа, связанная с ИИ, заключалась в интеграции сторонних API для автоматизации бизнес-задач широкого спектра: чтение, обработка, конвертирование и перевод пользовательских текстовых и графических данных, а также генерация пользовательского контента. Проект уже несколько месяцев находится в продакшене и имеет нулевой downtime (см. DreamCar в разделе «Кейсы»).",
+      "Другой опыт работы с нейросетями связан с моим личным проектом, в котором я использовал такие инструменты, как FastText и семантические векторы на Sentence Transformers и ONNX Runtime, для определения тем пользовательских публикаций, их хранения и поиска через pgvector для формирования рекомендательной ленты пользователям на основании их интересов и языка (см. Hiroba в разделе «Кейсы»). Проект также находится в продакшене.",
+      "Таким образом, у меня есть опыт применения ИИ-инструментов в решении бизнес-задач, создания, развёртывания, дальнейшего развития и поддержки архитектуры и инфраструктуры рабочих сервисов. Развитие в направлении Data Science мне интересно, и я бы хотел развиваться в этом направлении. Опыта в этой сфере у меня нет, но есть хороший опыт в смежных, а новые знания и компетенции я всегда готов и с интересом осваиваю в короткие сроки.",
+      "На остальной части сайта можно посмотреть мои проекты, стек и детали реализации.",
+      "10 дек 2026"
+    ]
+  },
+  "en": {
+    "title": "Cover Letter for X5 Group",
+    "paragraphs": [
+      "Hello!",
+      "I am writing regarding the Data Scientist vacancy in X5 Group's ad-hoc analytics team. My core profile covers full-stack Python development, system design and AI integration. I do not have direct experience developing neural networks. In the main project I have been leading for the last nine months, AI-related work involved integrating third-party APIs to automate a broad range of business tasks: reading, processing, converting and translating user-generated text and graphical data, as well as generating user content. The project has been in production for several months and has had zero downtime (see DreamCar in the Cases section).",
+      "My other experience with neural networks is connected with a personal project, where I used tools such as FastText and semantic vectors based on Sentence Transformers and ONNX Runtime to identify the topics of user posts, store and search them through pgvector, and form a recommendation feed based on users' interests and language (see Hiroba in the Cases section). The project is also in production.",
+      "As a result, I have experience applying AI tools to business problems and creating, deploying, further developing and maintaining the architecture and infrastructure of working services. I am interested in developing in the Data Science direction and would like to grow in this field. I do not have experience in this area, but I have solid experience in related ones, and I am always ready and interested in acquiring new knowledge and competencies quickly.",
+      "The rest of the website contains my projects, stack and implementation details.",
+      "10 Dec 2026"
+    ]
+  }
+}
