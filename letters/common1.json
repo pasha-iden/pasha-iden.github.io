@@ -1,0 +1,27 @@
+{
+  "company": "47 российским компаниям",
+  "ru": {
+    "title": "Открытое письмо 47 российским компаниям",
+    "paragraphs": [
+      "Здравствуйте!",
+      "Я Python-разработчик с двухлетним опытом. Занимаюсь backend и fullstack разработкой и проектированием веб-продуктов. Ищу возможность присоединиться к команде, где смогу применить свой опыт разработки и развития сложных систем.",
+      "Мой основной production-кейс — DreamCar: кипрский автомобильный маркетплейс на микросервисной архитектуре. Последние четыре месяца сервис находится в production с нулевым downtime: я отвечаю за архитектуру, backend, пользовательский интерфейс, интеграции, CI/CD, инфраструктуру, SEO и дальнейшее развитие.",
+      "В работе беру полную техническую ответственность: от декомпозиции бизнес-задач и проектирования модели данных до развёртывания, эксплуатации и развития продукта. Работаю с Python, асинхронными сервисами, PostgreSQL, Redis, Docker, CI/CD и web-интерфейсами, подключаю внешние API и AI-инструменты.",
+      "Параллельно с коммерческой разработкой я веду собственные проекты и расширяю инженерный диапазон. Например, в числе проектов: terminal-first публичная лента сообщений с системой рекомендаций и real-time взаимодействием.",
+      "Буду рад обсудить задачи в области Python-разработки и подходящие позиции в вашей команде. На этом сайте можно подробнее посмотреть мои проекты, стек и опыт.",
+      "16 дек 2026"
+    ]
+  },
+  "en": {
+    "title": "Open Letter to 47 Russian Companies",
+    "paragraphs": [
+      "Hello!",
+      "I am a Python developer with two years of experience. I work in backend and full-stack development and web product design. I am looking to join a team where I can apply my experience in building and developing complex systems.",
+      "My main production case is DreamCar, a Cyprus automotive marketplace built on a microservice architecture. For the last four months, the service has been in production with zero downtime; I am responsible for architecture, backend, user interface, integrations, CI/CD, infrastructure, SEO and ongoing development.",
+      "I take full technical ownership in my work: from decomposing business tasks and designing a data model to deployment, operations and product development. I work with Python, asynchronous services, PostgreSQL, Redis, Docker, CI/CD and web interfaces, and integrate external APIs and AI tools.",
+      "Alongside commercial development, I run personal projects and continue broadening my engineering range. For example, one of them is a terminal-first public message feed with a recommendation system and real-time interaction.",
+      "I would be glad to discuss Python-development tasks and suitable roles in your team. This website provides a closer look at my projects, stack and experience.",
+      "16 Dec 2026"
+    ]
+  }
+}
