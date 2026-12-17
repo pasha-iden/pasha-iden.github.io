@@ -1,0 +1,44 @@
+@font-face { font-family: "Resume Mono"; src: url("{{ regular_font_uri }}") format("truetype"); font-weight: 400; }
+@font-face { font-family: "Resume Mono"; src: url("{{ semibold_font_uri }}") format("truetype"); font-weight: 600; }
+@page {
+  size: A4;
+  margin: 27mm 12mm 16mm;
+  @top-left { content: "{{ header_first }}"; font-family: "Resume Mono", monospace; font-size: 6pt; font-weight: 600; }
+  @top-right { content: "{{ header_second }}"; font-family: "Resume Mono", monospace; font-size: 5.5pt; }
+  @bottom-left { content: "Pasha Iden · https://github.com/pasha-iden"; font-family: "Resume Mono", monospace; font-size: 6pt; }
+  @bottom-right { content: counter(page) "/" counter(pages); font-family: "Resume Mono", monospace; font-size: 6pt; }
+}
+{% if hide_margins_on_first_page %}@page:first { @top-left { content: none; } @top-right { content: none; } @bottom-left { content: none; } @bottom-right { content: none; } }{% endif %}
+* { box-sizing: border-box; }
+html, body { margin: 0; color: #000; background: #fff; font-family: "Resume Mono", monospace; font-size: 7.3pt; line-height: 1.28; }
+p { margin: 0 0 3.3mm; }
+h1, h2, h3 { margin: 0; color: #000; font-weight: 600; break-after: avoid; }
+h1 { margin: 0 0 4mm; font-size: 11pt; line-height: 1.15; }
+h2 { margin: 4mm 0 1.6mm; font-size: 8.2pt; line-height: 1.2; }
+h3 { margin: 3.4mm 0 1.2mm; font-size: 7.4pt; line-height: 1.2; }
+strong { font-weight: 600; }
+ul { margin: 0 0 3.4mm; padding: 0 0 0 4.6mm; }
+li { margin: 0 0 1.35mm; }
+a { color: #000; text-decoration: underline; overflow-wrap: anywhere; }
+.with-cover .document { break-before: page; }
+.document section { break-inside: auto; margin: 0 0 7mm; }
+.team-section { break-after: page; }
+.kicker { margin-bottom: 1.6mm; font-size: 6.3pt; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
+.lead { margin-bottom: 4mm; }
+.milestones { display: flex; flex-wrap: wrap; gap: 1.5mm 4mm; margin-bottom: 4mm; font-size: 6.5pt; }
+.milestones span { white-space: nowrap; }
+.case { margin: 0 0 7mm; break-inside: auto; }
+.case > h2 { margin-top: 0; font-size: 9pt; }
+.stack { font-size: 6.5pt; line-height: 1.32; }
+.links { font-size: 6.1pt; line-height: 1.35; }
+.project { margin: 4mm 0; break-inside: avoid; }
+.compact-item { margin: 0 0 4.4mm; break-inside: avoid; }
+.compact-item h2 { margin: 0 0 1mm; }
+.compact-item p { margin: 0 0 1.6mm; }
+.cover-page { height: 254mm; display: flex; align-items: center; justify-content: center; }
+.cover-block { width: 72mm; text-align: left; }
+.cover-name { margin: 0; font-size: 14pt; font-weight: 600; line-height: 1.2; }
+.cover-role { margin: 1.5mm 0 9mm; font-size: 8pt; }
+.qr-code { display: block; width: 72mm; height: 72mm; image-rendering: pixelated; }
+.cover-url { margin: 4mm 0 1.5mm; font-size: 7pt; }
+.cover-note { margin: 0; font-size: 6pt; line-height: 1.35; }

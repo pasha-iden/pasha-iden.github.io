@@ -255,6 +255,7 @@
         .personal-project-stack + .personal-project-stack { margin-top: 2px; }
         .personal-project-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
         .detail-contact { margin-top: 26px; padding-bottom: 4px; }
+        .detail-contact-actions { display: flex; flex-wrap: wrap; gap: 8px; }
         .detail-project-contact { margin-top: 14px; }
         .detail-project-links { display: flex; flex-wrap: wrap; gap: 8px; }
         .detail-cta { margin: 0 0 9px; color: var(--ink); font-size: clamp(.67rem, 1vw, .8rem); font-weight: 600; line-height: 1.55; letter-spacing: -.025em; }
@@ -358,7 +359,7 @@ Fullstack Product Engineer</p>
         <button class="easter-trigger" id="easter-trigger" type="button" aria-label="Open next step"><svg class="mail-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.4"></rect><path d="m3 6 9 7 9-7"></path></svg><span class="mail-notification" aria-hidden="true"></span></button>
     </div>
     <p class="site-credit">Copyright © 2026 Pasha Iden. Визуальные эффекты вдохновлены <a href="https://yandex.ru/cup/" target="_blank" rel="noopener noreferrer">Yandex Cup</a>. Реализация выполнена независимо и расширена с использованием OpenAI Terra-medium. Код распространяется по лицензии MIT.</p>
-    <button class="site-version" id="site-version" type="button" aria-label="Open version notes">v1.0.4</button>
+    <button class="site-version" id="site-version" type="button" aria-label="Open version notes">v1.0.5</button>
     <div class="theme-wash" id="theme-wash" aria-hidden="true"></div>
     <script>
         const footerCopy = {
@@ -890,7 +891,8 @@ Fullstack Product Engineer</p>
                             { title: 'Fast team reinforcement', text: 'Joining development with a minimal adaptation period and taking full ownership of a defined area.' }
                         ],
                         cta: 'Discuss the tasks and engagement format',
-                        contact: 'Message on Telegram'
+                        contact: 'Message on Telegram',
+                        pdf: 'Download PDF'
                     }
                 }
             },
@@ -1186,7 +1188,8 @@ Fullstack Product Engineer</p>
                             { title: 'Быстрое усиление команды', text: 'Подключаюсь к разработке с минимальным периодом адаптации и беру полноценную зону ответственности.' }
                         ],
                         cta: 'Обсудить задачи и формат подключения',
-                        contact: 'Написать в Telegram'
+                        contact: 'Написать в Telegram',
+                        pdf: 'Скачать PDF'
                     }
                 }
             }
@@ -2885,10 +2888,13 @@ Fullstack Product Engineer</p>
             const projectLinks = landing.outcome.projectLinks || (landing.outcome.productUrl ? [{ name: landing.outcome.productName, url: landing.outcome.productUrl }] : []);
             const hasSecondaryCta = Boolean(projectLinks.length && landing.outcome.contactCta);
             const projectCtaMarkup = hasSecondaryCta ? `<div class="detail-project-contact"><p class="detail-cta"><span class="detail-cta-text"></span></p><div class="detail-project-links">${projectLinks.map((link) => `<a class="telegram-contact detail-project-link" href="${link.url}" target="_blank" rel="noopener noreferrer" data-project-link="${link.name}"></a>`).join('')}</div></div>` : '';
+            const pdfDownload = landing.outcome.pdf
+                ? `<a class="telegram-contact detail-pdf-download" href="pdf/pavel_product_engineer_${currentLanguage}.pdf" download="${currentLanguage === 'ru' ? 'Павел Диденко' : 'Pavel Didenko'} - Product Engineer.pdf"></a>`
+                : '';
             const contactCtaMarkup = hasSecondaryCta
                 ? '<p class="detail-cta detail-contact-secondary"><span class="detail-contact-cta-text"></span><span class="loading-dots" aria-hidden="true"></span></p>'
                 : '<p class="detail-cta"><span class="detail-cta-text"></span><span class="loading-dots" aria-hidden="true"></span></p>';
-            detailPanel.innerHTML = `<div class="detail-current"><p class="detail-kicker"></p><h2 class="detail-title"></h2><div class="detail-timeline">${landing.milestones.map((milestone) => `<div><span class="timeline-value"></span><span class="timeline-caption${milestone.caption.includes('/') ? ' is-unit' : ''}"></span></div>`).join('')}</div><p class="detail-lead"></p><div class="detail-grid"><div class="detail-block"><p class="detail-package-title"></p><ul class="detail-package">${landing.package.items.map(renderPackageItem).join('')}</ul><p class="detail-extras-title"></p><ul class="detail-package detail-extras">${landing.package.extras.map(renderPackageItem).join('')}</ul></div></div></div><div class="detail-next" aria-live="polite"><h2 class="detail-title detail-result-title"></h2><p class="detail-result-lead"></p><p class="detail-effects-title"></p><ul class="detail-effects">${landing.outcome.effects.map(renderPackageItem).join('')}</ul>${projectCtaMarkup}${stackMarkup}<div class="detail-contact">${contactCtaMarkup}<a class="telegram-contact" href="https://t.me/pasha_iden" target="_blank" rel="noopener noreferrer"></a></div></div>`;
+            detailPanel.innerHTML = `<div class="detail-current"><p class="detail-kicker"></p><h2 class="detail-title"></h2><div class="detail-timeline">${landing.milestones.map((milestone) => `<div><span class="timeline-value"></span><span class="timeline-caption${milestone.caption.includes('/') ? ' is-unit' : ''}"></span></div>`).join('')}</div><p class="detail-lead"></p><div class="detail-grid"><div class="detail-block"><p class="detail-package-title"></p><ul class="detail-package">${landing.package.items.map(renderPackageItem).join('')}</ul><p class="detail-extras-title"></p><ul class="detail-package detail-extras">${landing.package.extras.map(renderPackageItem).join('')}</ul></div></div></div><div class="detail-next" aria-live="polite"><h2 class="detail-title detail-result-title"></h2><p class="detail-result-lead"></p><p class="detail-effects-title"></p><ul class="detail-effects">${landing.outcome.effects.map(renderPackageItem).join('')}</ul>${projectCtaMarkup}${stackMarkup}<div class="detail-contact">${contactCtaMarkup}<div class="detail-contact-actions"><a class="telegram-contact detail-telegram-contact" href="https://t.me/pasha_iden" target="_blank" rel="noopener noreferrer"></a>${pdfDownload}</div></div></div>`;
             requestAnimationFrame(() => {
                 renderDetailStack(landing.outcome.stack);
                 refreshCustomScrollbars();
@@ -3324,6 +3330,11 @@ Fullstack Product Engineer</p>
             });
         }
         function revealLanding(landing, job) {
+            const pdfDownload = detailPanel.querySelector('.detail-pdf-download');
+            if (pdfDownload) {
+                pdfDownload.href = `pdf/pavel_product_engineer_${currentLanguage}.pdf`;
+                pdfDownload.download = `${currentLanguage === 'ru' ? 'Павел Диденко' : 'Pavel Didenko'} - Product Engineer.pdf`;
+            }
             const titleElements = detailPanel.querySelectorAll('.detail-kicker, .detail-title, .detail-lead');
             const items = [[titleElements[0], landing.kicker], [titleElements[1], landing.title], [titleElements[2], landing.lead]];
             detailPanel.querySelectorAll('.detail-timeline > div').forEach((element, index) => {
@@ -3354,7 +3365,8 @@ Fullstack Product Engineer</p>
             const ctaText = detailPanel.querySelector(landing.outcome.contactCta ? '.detail-contact-cta-text' : '.detail-cta-text');
             const contact = detailPanel.querySelector('.detail-contact');
             const dots = detailPanel.querySelector('.loading-dots');
-            items.push([detailPanel.querySelector('.telegram-contact:not(.detail-project-link)'), landing.outcome.contact]);
+            items.push([detailPanel.querySelector('.detail-telegram-contact'), landing.outcome.contact]);
+            if (landing.outcome.pdf) items.push([detailPanel.querySelector('.detail-pdf-download'), landing.outcome.pdf]);
             const previousCta = ctaText.textContent;
             contact.classList.remove('is-cta-ready');
             dots.textContent = '';

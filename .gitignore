@@ -14,6 +14,8 @@ __pycache__/
 .vscode/
 
 # Operating-system files
+
+tmp/
 .DS_Store
 Thumbs.db
 vacancies.json

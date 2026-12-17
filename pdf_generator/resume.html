@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="{{ lang }}" class="{% if cover %}cover-only{% else %}content-only{% endif %}">
+<head>
+  <meta charset="utf-8">
+  <style>{{ css | safe }}</style>
+</head>
+<body>
+  {% if cover %}<main class="cover-page">
+    <div class="cover-block">
+      <p class="cover-name">{{ identity.name }}</p>
+      <p class="cover-role">{{ identity.role }}</p>
+      <img class="qr-code" src="{{ qr_data_uri }}" alt="{{ identity.site }}">
+      <p class="cover-url">{{ identity.site }}</p>
+      <p class="cover-note">{{ identity.note }}</p>
+    </div>
+  </main>{% endif %}
+  {% if content %}<main class="document">
+    <section class="team-section">
+      <p class="kicker">{{ team.kicker }}</p>
+      <h1>{{ team.title }}</h1>
+      <p class="lead">{{ team.lead }}</p>
+      {% if team.milestones %}<p class="milestones">{% for item in team.milestones %}<span>{{ item.value }}{% if item.caption %} - {{ item.caption }}{% endif %}</span>{% endfor %}</p>{% endif %}
+      <h2>{{ team.package.baseTitle }}</h2>
+      <ul>
+      {% for item in team.package["items"] %}<li><strong>{{ item.title }}</strong> - {{ item.text }}</li>{% endfor %}
+      </ul>
+      <h2>{{ team.outcome.title }}</h2>
+      <p class="lead">{{ team.outcome.lead }}</p>
+      <h2>{{ team.outcome.effectsTitle }}</h2>
+      <ul>
+        {% for item in team.outcome.effects %}<li><strong>{{ item.title }}</strong> - {{ item.text }}</li>{% endfor %}
+      </ul>
+      <p class="links"><strong>{{ team.outcome.cta }}</strong><br><a href="https://t.me/pasha_iden">https://t.me/pasha_iden</a></p>
+    </section>
+
+    <section>
+      <h1>{{ labels.cases }}</h1>
+      {% for case in cases %}
+      <article class="case">
+        {% if case.kicker %}<p class="kicker">{{ case.kicker }}</p>{% endif %}
+        {% if case.title %}<h2>{{ case.title }}</h2>{% endif %}
+        {% if case.lead %}<p class="lead">{{ case.lead }}</p>{% endif %}
+        {% if case.milestones %}<p class="milestones">{% for item in case.milestones %}<span>{{ item.value }}{% if item.caption %} - {{ item.caption }}{% endif %}</span>{% endfor %}</p>{% endif %}
+        {% if case.package %}
+        <h3>{{ case.package.baseTitle }}</h3>
+        <ul>{% for item in case.package["items"] %}<li><strong>{{ item.title }}</strong> - {{ item.text }}</li>{% endfor %}</ul>
+        {% if case.package.extras %}<h3>{{ case.package.extrasTitle }}</h3><ul>{% for item in case.package["extras"] %}<li><strong>{{ item.title }}</strong> - {{ item.text }}</li>{% endfor %}</ul>{% endif %}
+        {% endif %}
+        {% if case.stack %}<p class="stack"><strong>{{ labels.stack }}</strong> {{ case.stack | join(' · ') }}</p>{% endif %}
+        {% if case.projects %}
+          {% for project in case.projects %}
+          <div class="project"><h3>{{ project.name }}</h3><p><strong>{{ project.title }}</strong> - {{ project.subtitle }}</p><p>{{ project.description }}</p><p class="stack"><strong>{{ labels.stack }}</strong> {{ project.stack }}</p><p class="links"><a href="{{ project.url }}">{{ project.url }}</a>{% if project.videoUrl %}<br><a href="{{ project.videoUrl }}">{{ project.videoUrl }}</a>{% endif %}</p></div>
+          {% endfor %}
+        {% endif %}
+        {% if case.links %}<p class="links">{% for link in case.links %}<a href="{{ link.url }}">{{ link.url }}</a>{% if not loop.last %}<br>{% endif %}{% endfor %}</p>{% endif %}
+      </article>
+      {% endfor %}
+    </section>
+
+    <section>
+      <h1>{{ labels.competencies }}</h1>
+      {% for item in competencies %}
+      <article class="compact-item"><h2>{{ item.title }}</h2><p>{{ item.subtitle }}</p>{% if item.stack %}<p class="stack">{{ item.stack | join(' · ') }}</p>{% endif %}</article>
+      {% endfor %}
+    </section>
+
+    <section>
+      <h1>{{ labels.approach }}</h1>
+      {% for item in approach %}<article class="compact-item"><h2>{{ item.title }}</h2><p>{{ item.subtitle }}</p></article>{% endfor %}
+    </section>
+  </main>{% endif %}
+</body>
+</html>
