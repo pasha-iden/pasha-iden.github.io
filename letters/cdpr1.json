@@ -1,0 +1,47 @@
+{
+  "company": "CD PROJEKT RED",
+  "ru": {
+    "title": "Сопроводительное письмо в CD\u00a0PROJEKT\u00a0RED",
+    "paragraphs": [
+      "Приветствую команду CD PROJEKT RED!",
+      "Меня зовут Павел, я Python Backend-разработчик с двумя годами опыта. Прежде всего хочу сказать, что я огромный поклонник ваших игр, особенно Cyberpunk 2077, поэтому был очень рад найти вакансию Build Engineer, DevOps. Возможность применить свой опыт нетраннера в студии, которая создаёт такие миры, — для меня работа мечты и билет в высшую лигу.",
+      "Моя специализация объединяет веб-разработку, проектирование систем и DevOps: я создаю сервисы, автоматизирую их сборку и развёртывание, а затем поддерживаю их работу в production.",
+      "Мой основной коммерческий проект — DreamCar, автомобильный маркетплейс на микросервисной архитектуре. Я самостоятельно спроектировал и разработал продукт и отвечаю за его дальнейшее развитие: от Python-сервисов и интеграций до контейнерной инфраструктуры, GitHub Actions, blue-green развёртывания и эксплуатации в production с нулевым downtime.",
+      "Другой проект — Hiroba, публичная борда сообщений в терминале, при разработке которой я вдохновлялся эстетикой Cyberpunk 2077. Я разработал сервер и cli-клиент, организовал инфраструктуру и автоматизированную поставку, а также подготовил сборки клиента для Windows, Linux и macOS.",
+      "Мой опыт, который может быть полезен вашей команде:",
+      "• [Что-то из ничего] / Python — мой основной язык разработки. На нём я построил серверные сервисы DreamCar и сервер Hiroba, а также ряд более ранних, или личных проектов: реализовал бизнес-логику, интеграции и обработку данных. Основной стек: Python, asyncio, FastAPI, aiohttp, asyncpg.",
+      "• [Ускоренная подготовка] / DevOps, сборка и поставка — проектирую и поддерживаю процессы сборки и развёртывания. В DreamCar настроил контейнерную инфраструктуру и blue-green deployment через GitHub Actions; в Hiroba организовал автоматизированную поставку и кроссплатформенные сборки клиента, а также онлайн-мониторинг искина. Основной стек: Docker, Docker Compose, GitHub Actions, Linux, PyInstaller.",
+      "• [Обновление драйверов] / Поддержка и развитие кодовой базы — самостоятельно сопровождаю DreamCar: развиваю функциональность, работаю с взаимосвязанными сервисами, диагностирую и исправляю проблемы в production с текущей поддержкой 12 микросервисов и 75'000 LOC. Основной стек: Python, PostgreSQL, Redis, Docker, Linux.",
+      "• [Мастерская] / Разработка видеоигр — создал демоверсию «8-битного приключения» на собственном движке: разработал игровой цикл, управление состояниями, рендеринг и игровые механики, а также создал внутриигровой контент. Основной стек: Python, Pygame, Pillow.",
+      "• [Замкнутый цикл] / Системы контроля версий — использую Git и GitHub для работы с кодом, развития проектов и автоматизации поставки. В DreamCar и Hiroba репозитории связаны с процессами CI/CD. Основной стек: Git, GitHub, GitHub Actions.",
+      "• [Расцвет киберпанка] / Изучение новых технологий — создавая Hiroba, я исследовал терминальные интерфейсы, real-time взаимодействие и рекомендательные системы. Сейчас также самостоятельно изучаю программируемую электронику и управление физическими устройствами через код. Основной стек: Textual, Rich, WebSocket, Python, FT232H.",
+      "• [Обратная связь] / Английский язык — владею английским на уровне B2 и готов использовать его в работе и общении с командой.",
+      "• [Тонкая настройка] / Готовность и интерес к изучению недостающего стека по вакансии — готов освоить C#/.NET, Perforce, Horde и инструменты сборки Unreal Engine, а также разобраться в процессах, принятых в команде",
+      "Я с готовностью выполню тестовое задание, в том числе поработаю над реальной задачей команды, результат которой может найти практическое применение. Я нахожусь в России и готов к переезду в Варшаву; для релокации мне потребуется помощь компании.",
+      "Буду очень рад возможности применить свои перки, работая в вашей команде. На этом сайте можно подробнее познакомиться с моими проектами, стеком и их технической реализацией.",
+      "Нам предстоит изменить эту индустрию."
+    ]
+  },
+  "en": {
+    "title": "Cover Letter to CD\u00a0PROJEKT\u00a0RED",
+    "paragraphs": [
+      "Greetings, CD PROJEKT RED team!",
+      "My name is Pavel, and I am a Python Backend Developer with two years of experience. First of all, I am a huge fan of your games, especially Cyberpunk 2077, so I was delighted to find the Build Engineer, DevOps opening. The opportunity to apply my netrunner experience at a studio that creates worlds like these is my dream job and a ticket to the major leagues.",
+      "My work combines web development, system design and DevOps: I build services, automate their build and deployment processes, and then support them in production.",
+      "My main commercial project is DreamCar, a car marketplace built on a microservice architecture. I independently designed and developed the product and remain responsible for its ongoing development: from Python services and integrations to container infrastructure, GitHub Actions, blue-green deployment and production operations with zero downtime.",
+      "Another project is Hiroba, a public terminal message board whose design was inspired by the aesthetics of Cyberpunk 2077. I developed the server and CLI client, set up the infrastructure and automated delivery, and prepared client builds for Windows, Linux and macOS.",
+      "My experience that could be useful to your team:",
+      "• [Ex Nihilo] / Python — my primary development language. I built DreamCar's backend services and Hiroba's server in Python, along with several earlier and personal projects, implementing business logic, integrations and data processing. Core stack: Python, asyncio, FastAPI, aiohttp, asyncpg.",
+      "• [Queue Acceleration] / DevOps, build and delivery — I design and maintain build and deployment processes. For DreamCar, I set up container infrastructure and blue-green deployment through GitHub Actions; for Hiroba, I implemented automated delivery, cross-platform client builds and live AI monitoring. Core stack: Docker, Docker Compose, GitHub Actions, Linux, PyInstaller.",
+      "• [Driver Update] / Codebase maintenance and development — I independently maintain DreamCar, develop its functionality, work with interconnected services, and diagnose and resolve production issues. The system currently comprises 12 microservices and 75,000 lines of code. Core stack: Python, PostgreSQL, Redis, Docker, Linux.",
+      "• [Workshop] / Game development — I created a demo of 8-bit Adventure on my own engine, developing the game loop, state management, rendering and gameplay mechanics, as well as creating the in-game content. Core stack: Python, Pygame, Pillow.",
+      "• [Data Recycler] / Version control — I use Git and GitHub to manage code, develop projects and automate delivery. The DreamCar and Hiroba repositories are connected to CI/CD workflows. Core stack: Git, GitHub, GitHub Actions.",
+      "• [Renaissance Punk] / Learning new technologies — while creating Hiroba, I explored terminal interfaces, real-time interaction and recommendation systems. I am also independently studying programmable electronics and controlling physical devices through code. Core stack: Textual, Rich, WebSocket, Python, FT232H.",
+      "• [Feedback Loop] / English — I have B2 English proficiency and am ready to use it in my work and communication with the team.",
+      "• [All Things Cyber] / Interest in learning technologies required for the role — I am ready to learn C#/.NET, Perforce, Horde and Unreal Engine build tools, as well as the team's established processes.",
+      "I would gladly complete a test assignment, including working on a real team task whose outcome could be put to practical use. I am based in Russia and ready to relocate to Warsaw; I would need the company's support with relocation.",
+      "I would be delighted to put my perks to work as part of your team. You can explore my projects, stack and technical implementations in more detail on this website.",
+      "We have an industry to reshape."
+    ]
+  }
+}
